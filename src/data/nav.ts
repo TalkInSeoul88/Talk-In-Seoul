@@ -21,7 +21,7 @@ export const TABS = [
     label: 'Talk',
     ko: '대화',
     roman: 'deh-hwah',
-    paths: ['/talk', '/conversation', '/real-talk'],
+    paths: ['/talk', '/conversation', '/real-talk', '/real-korean'],
   },
   {
     id: 'practice',
@@ -42,6 +42,14 @@ export const TABS = [
 ] as const
 
 export type SectionId = 'sounds' | 'talk' | 'practice'
+
+export const BONUS_LINK = {
+  to: '/real-korean',
+  label: 'Bonus: Real Korean',
+  ko: '보너스',
+  roman: 'boh-nuh-sseu',
+  detail: 'Real Korean people actually say every day.',
+}
 
 export const PROGRESS_LINK = {
   to: '/progress',
@@ -101,7 +109,7 @@ export const SECTIONS: Record<
     label: 'Talk',
     ko: '대화',
     roman: 'deh-hwah',
-    lede: 'Everyday phrases and counter talk.',
+    lede: 'Everyday phrases, bonus lines, and counter talk.',
     links: [
       {
         to: '/conversation',
@@ -117,6 +125,7 @@ export const SECTIONS: Record<
         roman: 'sheel-juhn',
         detail: 'At the counter with Jung.',
       },
+      BONUS_LINK,
     ],
   },
   practice: {
