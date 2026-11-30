@@ -419,7 +419,7 @@ Record these filenames. The lines stay off the public page until a full-course c
 
 ## Bonus: Real Korean
 
-Open to every student at `/real-korean`. Same lookup as the other clips: `/audio/{audioId}.mp3`. These six files live in a folder. If a file is missing, the card says **Recording coming soon**. Do not add silent placeholders.
+Open to every student at `/real-korean`. Same lookup as the other clips: `/audio/{audioId}.mp3`. These six files are Jung’s recordings. If a file is missing, the card says **Recording coming soon**. Do not replace them with silent placeholders.
 
 | # | Say | File |
 | --- | --- | --- |
