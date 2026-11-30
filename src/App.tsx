@@ -7,6 +7,7 @@ import AdminCourses from './pages/AdminCourses'
 import AdminHomework from './pages/AdminHomework'
 import AdminNotices from './pages/AdminNotices'
 import Batchim from './pages/Batchim'
+import BonusRealKorean from './pages/BonusRealKorean'
 import Conversation from './pages/Conversation'
 import Homework from './pages/Homework'
 import Home from './pages/Home'
@@ -42,6 +43,7 @@ export default function App() {
             <Route path="/numbers" element={<BeginnerGate><Numbers /></BeginnerGate>} />
             <Route path="/conversation" element={<BeginnerGate><Conversation /></BeginnerGate>} />
             <Route path="/real-talk" element={<BeginnerGate><RealTalk /></BeginnerGate>} />
+            <Route path="/real-korean" element={<BonusRealKorean />} />
             <Route path="/trace" element={<BeginnerGate><Trace /></BeginnerGate>} />
             <Route path="/quiz" element={<BeginnerGate><Quiz /></BeginnerGate>} />
             <Route path="/this-week" element={<BeginnerGate><ThisWeek /></BeginnerGate>} />

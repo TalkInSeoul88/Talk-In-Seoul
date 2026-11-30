@@ -36,7 +36,7 @@ export default function AccessCodeCard() {
       <p className="kicker">Class access</p>
       <h2>Have a code from class?</h2>
       <p className="tiny">
-        Enter it once. No account. Without a code you can still use Home, 모음(vowels),
+        Enter it once. No account. Without a code you can still use Home, Bonus: Real Korean, 모음(vowels),
         자음(consonants), 쌍자음(double consonants), Easy 20 단어, and Next 20 단어. Notices unlock with this
         code. Homework, This Week, Trace, and Real Talk weeks 5–7 need an 8-week course code.
       </p>

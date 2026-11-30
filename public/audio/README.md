@@ -417,6 +417,19 @@ Record these filenames. The lines stay off the public page until a full-course c
 `realtalk-geem-bahp-doo-geh-joo-seh-yoh.mp3`
 `realtalk-oh-dahl-luh-yeh-yoh.mp3`
 
+## Bonus: Real Korean
+
+Open to every student at `/real-korean`. Same lookup as the other clips: `/audio/{audioId}.mp3`. These six files live in a folder. If a file is missing, the card says **Recording coming soon**. Do not add silent placeholders.
+
+| # | Say | File |
+| --- | --- | --- |
+| 1 | 그거 뭐지? (geu-guh mwoh-jee) What's that called? | `bonus-real-korean/01.mp3` |
+| 2 | 그게 뭐였더라? (geu-geh mwoh-yuht-duh-rah) What was it again? | `bonus-real-korean/02.mp3` |
+| 3 | 그거 있잖아요 (geu-guh eet-jahn-ah-yoh) You know that thing... | `bonus-real-korean/03.mp3` |
+| 4 | 얼마예요? (uhl-mah-yeh-yoh) How much is it? | `bonus-real-korean/04.mp3` |
+| 5 | 매워요? (meh-woh-yoh) Is it spicy? | `bonus-real-korean/05.mp3` |
+| 6 | 지금 어디쯤이세요? (jee-geum uh-dee-jjeum-ee-seh-yoh) About where are you now? (polite) | `bonus-real-korean/06.mp3` |
+
 ## Grammar
 
 Intermediate 1 lines are not listed here. When Jung records them, the files are `grammar-i1-ida-1.mp3` through `grammar-i1-ida-3.mp3`, `grammar-i1-have-1.mp3` through `grammar-i1-have-3.mp3`, and `grammar-i1-polite-1.mp3` through `grammar-i1-polite-3.mp3`. A missing file says **Recording coming soon**.

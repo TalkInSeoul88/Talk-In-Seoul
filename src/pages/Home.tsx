@@ -4,7 +4,7 @@ import LevelLock from '../components/LevelLock'
 import { Link } from 'react-router-dom'
 import { WEEK_1_LESSON } from '../data/content'
 import { hasLevel } from '../data/levels.ts'
-import { PROGRESS_LINK } from '../data/nav'
+import { BONUS_LINK, PROGRESS_LINK } from '../data/nav'
 import { useEnrollment } from '../lib/enrollment.tsx'
 import Homework from './Homework'
 import Notices from './Notices'
@@ -34,6 +34,16 @@ export default function Home() {
       </header>
 
       <AccessCodeCard />
+
+      <Link className="home-link" to={BONUS_LINK.to}>
+        <span>
+          <strong>
+            {BONUS_LINK.label} · {BONUS_LINK.ko} ({BONUS_LINK.roman})
+          </strong>
+          <span className="tiny">{BONUS_LINK.detail}</span>
+        </span>
+        <Chevron />
+      </Link>
 
       {beginnerOpen ? (
         <>
