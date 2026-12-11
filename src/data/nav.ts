@@ -93,7 +93,7 @@ export const SECTIONS: Record<
         to: '/batchim',
         label: 'Bottom Sounds',
         ko: '받침',
-        roman: 'bah-chim',
+        roman: 'baht-cheem',
         detail: 'Easy words with a bottom letter.',
       },
       {

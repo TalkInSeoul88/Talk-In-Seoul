@@ -125,6 +125,43 @@ test('the three sections are in the menu and stay unlocked', () => {
     const source = readFileSync(join(root, 'src/pages', page), 'utf8')
     assert.doesNotMatch(source, /useCourseGate|CourseLocked|ClassLocked/)
   }
+  const batchim = readFileSync(join(root, 'src/pages/Batchim.tsx'), 'utf8')
+  assert.match(batchim, /id="what-is-batchim"/)
+  assert.match(batchim, /id="why-batchim-slides"/)
+  assert.equal(batchim.includes('겹받침'), false)
+  assert.equal(batchim.includes('연음'), false)
+  assert.equal(/[\u4e00-\u9fff]/.test(batchim), false)
+  const lesson = batchim
+    .replace(/<[^>]+>/g, '')
+    .replace(/&apos;/g, "'")
+    .replace(/\{' '\}/g, ' ')
+    .replace(/\s+/g, ' ')
+  for (const phrase of [
+    'Batchim (받침, baht-cheem) = the bottom letter',
+    'Why does the bottom letter slide over?',
+    '밥 (bahp)',
+    '방 (bahng)',
+    '맛있어요 (mah-shee-ssuh-yoh)',
+    '마시써요 (mah-shee-ssuh-yoh)',
+    '있어요 (ee-ssuh-yoh)',
+    '이써요 (ee-ssuh-yoh)',
+    '없어요 (uhp-ssuh-yoh)',
+    '업써요 (uhp-ssuh-yoh)',
+    '잇어요 (ee-suh-yoh)',
+    '어요 (uh-yoh)',
+    'a-napple',
+    'pi-ki-tup',
+    'k, n, t, l, m, p, ng',
+  ]) {
+    assert.equal(lesson.includes(phrase), true, phrase)
+  }
+  for (const match of lesson.matchAll(/[가-힣]+/g)) {
+    const after = lesson.slice(match.index + match[0].length)
+    const followed =
+      /^\s*\([a-z]+(?:-[a-z]+)*\)/.test(after) || /^\s*,\s*[a-z]+(?:-[a-z]+)*\)/.test(after)
+    assert.equal(followed, true, `${match[0]} -> ${JSON.stringify(after.slice(0, 48))}`)
+  }
+  assert.match(nav, /baht-cheem/)
   const conversation = readFileSync(join(root, 'src/pages/Conversation.tsx'), 'utf8')
   assert.match(conversation, /Fifteen phrases you can use right away/)
   assert.match(conversation, /id="essential"/)

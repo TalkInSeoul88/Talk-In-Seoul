@@ -2241,6 +2241,21 @@ code {
   font-size: 0.95rem;
 }
 
+.explain-list {
+  margin: 0.15rem 0 0.85rem;
+  padding: 0 0 0 1.1rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.explain-list li + li {
+  margin-top: 0.5rem;
+}
+
+.card .explain-list + .callout {
+  margin-top: 0;
+}
+
 .grammar-sentence {
   padding: 0.85rem 0;
   border-bottom: 1px solid var(--line);
