@@ -1,6 +1,6 @@
 import CourseLocked from '../components/CourseLocked'
 import { WEEK_1_LESSON } from '../data/content'
-import { CLASS_MATERIALS, PUBLIC_MATERIALS, weekSheetHref, type WeekMaterial } from '../data/materials'
+import { CLASS_MATERIALS, STUDENT_WEEKS, weekSheetHref, type WeekMaterial } from '../data/materials'
 import { useCourseGate } from '../lib/course-access.ts'
 import { useEnrollment } from '../lib/enrollment.tsx'
 
@@ -29,11 +29,20 @@ export default function ThisWeek({ embedded = false }: { embedded?: boolean }) {
         <section>
           <h2 className="section-title">Study Material</h2>
           <p className="tiny material-note">Open to view or print.</p>
-          <nav className="home-links" aria-label="Study material">
-            {PUBLIC_MATERIALS.map((item) => (
-              <MaterialLink key={item.id} item={{ ...item, href: weekSheetHref(item.id, course.code as string) }} />
-            ))}
-          </nav>
+          {STUDENT_WEEKS.map((week) => (
+            <section key={week.week} className="week-block" aria-label={`Week ${week.week}`}>
+              <h3 className="section-title">Week {week.week}</h3>
+              <p className="tiny material-note">{week.focus}</p>
+              <nav className="home-links" aria-label={`Week ${week.week} study material`}>
+                {week.materials.map((item) => (
+                  <MaterialLink
+                    key={item.id}
+                    item={{ ...item, href: item.href || weekSheetHref(item.id, course.code as string) }}
+                  />
+                ))}
+              </nav>
+            </section>
+          ))}
           {CLASS_MATERIALS.length > 0 ? (
             <div className="card">
               <p className="kicker">Class materials</p>

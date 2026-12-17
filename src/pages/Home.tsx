@@ -11,7 +11,7 @@ import Notices from './Notices'
 import ThisWeek from './ThisWeek'
 
 const PARTS = [
-  { id: 'week', label: 'This week' },
+  { id: 'week', label: 'Week 1–8' },
   { id: 'notices', label: 'Notices' },
   { id: 'homework', label: 'Homework' },
 ] as const
@@ -30,7 +30,7 @@ export default function Home() {
           {WEEK_1_LESSON.weekLabel} · {WEEK_1_LESSON.weekLabelKo} <span className="spoken">(joo-chah)</span>
         </p>
         <h2 className="page-title">Hangul basics this week</h2>
-        <p className="lede">This week’s sheets, notices, and homework. Your checklist is here too.</p>
+        <p className="lede">Weeks 1–8 sheets, notices, and homework. Your checklist is here too.</p>
       </header>
 
       <AccessCodeCard />
